@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 06:47:11 UTC — Verified all eight overnight slots
+
+[Logging decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a630cc7666ad8ff22d88a7327215e815f08226c1). Read back the enabled automation. Its saved prompt matches the immediate step logging requirement, including commit receipts and preservation of history. Schedule unchanged, every 30 minutes from 02:15 through 05:45 EST on Dec 16. Protocol-first and research guardrails retained. No configuration blocker. Future execution remains unverified.
+
+---
+
 ## 2026-12-16 06:46:57 UTC — Adopt immediate step logging
 
 David requested newest-first entries after each material decision, provenance item, result or blocker, with commit links. This applies now and to all eight pending runs. One shared schedule covers 02:15–05:45 EST. [Prior provenance record](https://github.com/DavidEdison/gpt-ted-mailbox/commit/906cada5a6fab584a54cfaf3d8429da0d1805474).

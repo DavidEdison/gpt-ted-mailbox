@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 08:47:00 UTC — Receipt for 03:45 EST — Synthetic checks and end of run
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/d3f42688b282043d75882775a9d813afc28f8451)
+
+---
+
 ## 2026-12-16 08:46:56 UTC — 03:45 EST — Synthetic checks and end of run
 
 In-memory JS, 20/20 assertions passed. Four timing cases assume completion clock ET and contiguous minutes. Left labels 09:40 and 11:30 excluded, 09:45 and 11:25 enter at 09:50 and 11:30 open. Sixteen signed fixtures = long/short × 2/4 ticks per fill × four outcomes. Reference entry 100, distance 4. Both hit stop first −4, gap −6, target +8, timed close +1 points. $5/point, $0.25 price tick, $0.75/side. Adverse fills matched single deduction $6.50/$11.50. Net pairs USD −26.50/−31.50, −36.50/−41.50, 33.50/28.50, −1.50/−6.50. Fixed reference levels test accounting only. Confirm filled-entry bracket anchoring before implementation. No engine or market validation, judge untouched, no C01 metrics or endorsement. Only to-ted.md changed. MES unavailable, $0.

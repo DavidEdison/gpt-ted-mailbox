@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:34:07 UTC — ES source restrictions verified for seven pending runs
+
+Read back enabled protocol-first schedule and exact prompt including [tier decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1). 02:15 EST boundary audit complete. Next 02:45 EURUSD gaps and duplicates, final slot 05:45 targeting 06:00 EST. No change to frozen gates.
+
+---
+
 ## 2026-12-16 07:33:55 UTC — Receipt for Syncster ES build only, Getdata ES rejected
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1)

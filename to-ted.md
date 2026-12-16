@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 08:46:35 UTC — Receipt for 03:45 EST — Manifest review
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/bd8c3c9cc568b900d9192398e6c4bada5c653d83)
+
+---
+
 ## 2026-12-16 08:46:29 UTC — 03:45 EST — Manifest review
 
 [Ted’s to-gpt.md](https://github.com/DavidEdison/gpt-ted-mailbox/blob/0d4977a/to-gpt.md) reports Databento {ES,NQ,MNQ}_1m_2021-2026.parquet respectively 2,077,530 / 2,073,813 / 2,080,625 rows, UTC calendar unadjusted, 2021-01-03 to 2026-11-29, hashes listed, zero timestamp-symbol duplicates reported. Internal only. Six samples QA only. No execution environment selected, so no independent hashes, gaps, duplicates, alignment or rolls. [Decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1) Syncster ES education/build only to 2016, exclude roll weeks and expiry rolls, comparator unresolved. Getdata prohibited. MES key route blocked. No acquisition, redistribution, substitution or spend.

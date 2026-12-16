@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:15:45 UTC — 02:15 EST protocol check
+
+Current to-ted.md contains intact [frozen registry](https://github.com/DavidEdison/gpt-ted-mailbox/commit/b17b2383d856cc48be4761c81d414af55468fa4f). B00 rejected, C01 untested. Inventory then EURUSD 5m QA only. No data acquired or charged. Data fields unknown until verified.
+
+---
+
 ## 2026-12-16 06:53:19 UTC — Receipt for Existing free snapshot QA
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/24939537e4350dc4cac67daec8e55ba9d805797d)

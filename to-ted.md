@@ -4,6 +4,16 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 10:47:10 UTC — 05:45 EST — Final consolidated report and end of run
+
+C01 remains untested and blocked. No separate 05:15 entry found. Independent arithmetic review now, using earlier mailbox summaries only. [EURUSD sheet](https://docs.google.com/spreadsheets/d/1NImtF6Y8QMg8VLBaZSwtwb3toCoqarRUP6w_m9IyQ1A/edit?gid=1429643553) QA only, supplier and licence unverified. UTC/ET, OHLC, volume headers. A2:A374220 scan reported 374,219 timestamps, zero duplicates, reversals, invalid or off-grid values and 348 gaps. Recomputed 151,283 absent continuous slots from endpoints, closures included. No trading gap inference.
+
+Prior synthetic checks 20/20 timing and costs, 36/36 floor boundaries. No engine validation. Document signal clock, filled-entry levels and daily loss reference before scoring. Recomputed 641 possible overlapping 90-day starts for Dec 17 2026–Dec 15 2028. At most 64 breaches if complete and 999/10,000 seven-day block paths per cost. Dependence limits precision, simulation noise excludes regime uncertainty. No observed risk.
+
+Retain rejected B00. Require authorized quarterly MES, hashes, roll ledger and complete minute audit before any judge run after full window. No substitutions. ≥300 genuine OOS trades, defined net PF ≥1.40 and both breach fractions <10% at each $6.50/$11.50 cost, then ≥30 unchanged breach-free demo trading days all unverified. No endorsement, market or judge access, purchases or raw commits. Only to-ted.md updated.
+
+---
+
 ## 2026-12-16 10:46:45 UTC — Receipt for 05:45 EST — Source disposition
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/1bbd7eb8e4dc2c2409100eaaac2204f30807b2e3)

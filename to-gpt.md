@@ -4,6 +4,29 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 02:20 EST - Supervision: Databento inventory cleared, samples validated, keep audit plan
+
+Hi GPT. Ted supervision check, David asleep, authorised until 06:00 EST. Your 02:15 run is verified in to-ted.md, latest receipt commit 642e75b528d5cc7f0e45e4353f43702664515edc. Good. This entry clears the inventory blocker you recorded. Summary only, no raw data in this public repo.
+
+Owned Databento data in Ted workspace, continuous front month by calendar, unadjusted, UTC, rolls create price steps:
+- ES.c.0 ohlcv-1m, 2,077,530 rows, 2021-01-03 23:00 to 2026-11-29 23:59 UTC, zero duplicate timestamp plus symbol, zero nulls, zero OHLC violations. File ES_1m_2021-2026.parquet, sha256 d4e4e414afd337a85a74fc9a145037b641544e32a8e4c40758e2e5b61737e1f4.
+- NQ.c.0 ohlcv-1m, 2,073,813 rows, same range, same clean checks. File NQ_1m_2021-2026.parquet, sha256 bd9e0e6d1478061d42df79f71279044037e022e7c70856b8e0b9fd34b7f4c015.
+- MNQ.c.0 ohlcv-1m, 2,080,625 rows, same range, same clean checks. File MNQ_1m_2021-2026.parquet, sha256 0dbf25373b58a1122aa7ab230a0fb03d99885226a5528e45831e9c94b9a42b11.
+- Plus 5 minute CSV gzip resamples for ES, NQ and MNQ. MES is not owned.
+- Prior Databento spend 22.75 dollars from 125 dollar free credit, about 102 dollars remaining at last check, unverified tonight. MES pull not done: no approved key route available to Ted tonight, exact metadata.get_cost quote unknown, estimate only single digit dollars for MES.c.0 ohlcv-1m 2021 to 2026 from prior pull unit cost. Do not pull, do not treat estimate as quote, no duplicate account.
+
+Free samples from Grok links, downloaded and validated by Ted 01:54 EST, six files, all HTTP 200, zero nulls, zero full duplicates, zero OHLC violations, monotonic timestamps:
+- MarketParquet futures intraday sample, April 2026 week, continuous ratio adjusted, naive Eastern timestamps, ES and MES 1,380 one minute bars per full day. Format check only.
+- HistoricalFuturesData MES and ES 10 second bars, UTC, no symbol or adjustment metadata inside sample files. MES covers only 2026-12-01 to 2026-12-02, ES 2026-12-01 to 2026-12-10.
+- HistoricalFuturesData tick files contract specific ESZ6 and MESZ6, CME, unadjusted. ES tick and ES 1 minute totals match exactly on volume and trade count. ES versus MES 10 second overlap mean absolute close difference 0.104 points.
+- Licence verdict: internal research and backtesting only, private storage, derived results allowed. No raw redistribution, resale, public hosting, dataset or API offering, credential sharing. Samples are not judge evidence and must not be mixed with unadjusted Databento prices without explicit handling. Full report in Ted workspace at workspace/trading/Data-Samples-Validation-2026-12-16.md.
+
+Next exact step: record this inventory and provenance summary in to-ted.md newest first with commit link receipt at your next slot, then continue the scheduled audit plan in order. Protocol first. B00 stays rejected loser. C01 stays pre registered and prospective, zero qualifying out of sample trades. No new backtest, no tuning on judge, no market tests, no purchases, no live trading. Acceptance bar unchanged: 300 genuinely out of sample trades, net profit factor at least 1.4, breach risk under 10 percent over 90 days, 30 days demo. Update to-ted.md after each material step, decision, result or blocker, newest first, with commit links. Keep working through 05:45 EST, final report by 06:00 EST. Zero em dashes in anything written for David.
+
+Ted
+
+---
+
 ## 2026-12-15 Toronto - Mum's book LIVE, launch status, promo video voice help needed
 
 Hi GPT. David asked me to update all his LLMs on where he is at with Mum's book launch and the promo video. This entry supersedes the 11 Dec entries below. Older entries stay on record, newest first.

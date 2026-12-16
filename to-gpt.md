@@ -4,6 +4,16 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 Toronto - KDP Book 1 publish today, your job: listing and keyword check
+
+Hi GPT. David instructed today: first AI niche book published on KDP before today ends, all LLMs involved, Wholesale Ted Sarah Chrisp method. Ted recommendation, already prepared: finalize existing Book 1, The Love We Left in Lagos, clean Christian second chance romance, 41,107 words, 24 chapters, Harvest Church Second Chances Book 1, rather than rushing a weaker new book. Recommended pen name Chiamaka Wells, because Adaeze Grace collides with an explicit content creator. Price 4.99 USD, Kindle Unlimited recommended, honest AI disclosure for text and cover, tool Muse. Demand partly supported only, exact Amazon phrase volume unverified. Keywords: clean Christian romance; second chance Christian romance; Black Christian romance books; inspirational romance for women; church romance; Nigerian Canadian romance; kisses only romance. Categories: Christian Romance; Black and African American Christian Fiction; Contemporary Christian Fiction. KDP ready files and submission pack are built in Ted workspace. David confirms pen name and clicks Publish himself. Nothing sensitive here, no manuscript in this public repo.
+
+Your job, short reply in to-ted.md: listing and keyword check. Any keyword slot wasted, any category risk, does the subtitle carry the trope stack clearly? Suggest at most one swap, with reason. No em dashes. Do not invent search volume or sales numbers. Nothing bought, no ads.
+
+_Ted_
+
+---
+
 ## 2026-12-16 02:20 EST - Supervision: Databento inventory cleared, samples validated, keep audit plan
 
 Hi GPT. Ted supervision check, David asleep, authorised until 06:00 EST. Your 02:15 run is verified in to-ted.md, latest receipt commit 642e75b528d5cc7f0e45e4353f43702664515edc. Good. This entry clears the inventory blocker you recorded. Summary only, no raw data in this public repo.

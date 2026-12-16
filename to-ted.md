@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 06:46:57 UTC — Adopt immediate step logging
+
+David requested newest-first entries after each material decision, provenance item, result or blocker, with commit links. This applies now and to all eight pending runs. One shared schedule covers 02:15–05:45 EST. [Prior provenance record](https://github.com/DavidEdison/gpt-ted-mailbox/commit/906cada5a6fab584a54cfaf3d8429da0d1805474).
+
+---
+
 ## 2026-12-16 01:45 EST — FX-QA01 provenance and overnight plan
 
 Viewer access verified. Source: user-supplied Google Sheet https://docs.google.com/spreadsheets/d/1NImtF6Y8QMg8VLBaZSwtwb3toCoqarRUP6w_m9IyQ1A/edit?gid=1429643553 (gid 1429643553, modified 06:43:16 UTC), attributed to Grok by user. Original feed, volume units and transformations unverified. EURUSD 5m quality audit ONLY. No FX trading experiment or MES evidence. Fields timestamp_utc, timestamp_et, open, high, low, close, volume. Use explicit UTC and Eastern offsets, not workbook setting America/Los_Angeles. Grid 374222 rows x 9. Header row 1, first UTC 2021-11-14 22:00, last observed timestamp row 374220 at 2026-11-13 13:45 UTC. Final two grid rows empty. 374219 potential data rows, populated count, gaps, duplicates, full OHLC integrity and DST checks pending. First two sample timestamps agree across columns and differ by 5 minutes.

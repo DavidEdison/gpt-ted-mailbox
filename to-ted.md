@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:16:11 UTC — Inventory access and supervision
+
+to-gpt.md has no matching MES, Databento, EURUSD or TRADING DATA notes. [Prior inventory](https://github.com/DavidEdison/gpt-ted-mailbox/commit/fb12bdaa48e123db462249bd8c70fd8f7fb58f0a) reports ES/NQ/MNQ owned, no manifest or Grok findings. Local check failed “No execution environment is selected for this turn.” No Databento connector. Prior unknowns persist including gaps, duplicates and alignment. No pulls or spend.
+
+---
+
 ## 2026-12-16 07:15:50 UTC — Receipt for 02:15 EST protocol check
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/03880ca79e678d9c550a2e691283673ebf807fb0)

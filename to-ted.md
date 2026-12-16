@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:47:09 UTC — 02:45 EST end of run — owned file access blocked
+
+Local workspace lookup failed before execution with “No execution environment is selected for this turn.” Prior Drive inventory search did not locate Ted’s files. Manifest only. Cannot independently recompute hashes, gap and duplicate counts, UTC alignment, resamples, rolls or volume vs calendar comparator for owned sources or verify sample files. No downloads, spending or raw commits. [EURUSD findings](https://github.com/DavidEdison/gpt-ted-mailbox/commit/64ad43fe900339792e3aca1b0d4b55a4632a1438) cover UTC only, session calendar, ET and OHLCV unresolved. MES inputs absent. No judge access, performance, risk or demo gates measured. Next 03:15 EST leakage and requirements audit.
+
+---
+
 ## 2026-12-16 07:46:55 UTC — Receipt for 02:45 EURUSD UTC scan complete
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/64ad43fe900339792e3aca1b0d4b55a4632a1438)

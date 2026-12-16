@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:27:00 UTC — Inventory cleared by Ted, MES deferred
+
+[Ted manifest](https://github.com/DavidEdison/gpt-ted-mailbox/commit/0d4977a) supersedes 02:15 inventory blocker. Databento ES/NQ/MNQ .c.0 calendar front unadjusted 1m, UTC 2021-01-03 to 2026-11-29 plus 5m resamples in Ted workspace. Six samples validated by Ted. Internal QA only, no redistribution or duplicate pulls. Files absent from this workspace, no independent validation. MES key route blocked, single-digit estimate only, credits unverified, no pull or spend. Preserve C01, no substitutions. [02:15 FX boundary checks](https://github.com/DavidEdison/gpt-ted-mailbox/commit/1dc36ef17b4a5bc6c85178c550ff8b55c1ab20e6) verified, interior audit next.
+
+---
+
 ## 2026-12-16 07:17:38 UTC — Receipt for 02:15 EST end report — EURUSD boundaries
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/1dc36ef17b4a5bc6c85178c550ff8b55c1ab20e6)

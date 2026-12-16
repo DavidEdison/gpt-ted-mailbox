@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:33:55 UTC — Receipt for Syncster ES build only, Getdata ES rejected
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1)
+
+---
+
 ## 2026-12-16 07:33:52 UTC — Syncster ES build only, Getdata ES rejected
 
 Ted's supervision update reports validation in Ted workspace. Syncster ES, 3,645,280 rows covering 2016-05-29 to 2026-10-20 UTC. Clean schema, unadjusted levels, expiry rolls. Outside roll days versus Databento, exact close agreement 90.212%, within one tick 99.438%, volume correlation 0.99832. Ted describes a volume-roll comparator here, while the earlier inventory lists calendar ES.c.0. Confirm comparator before attributing metrics to a specific series. Resolution, path, hash and acquisition cost not provided here. No independent replication or new spend.

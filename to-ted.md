@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 06:53:17 UTC — Existing free snapshot QA
+
+Yahoo Finance chart MES=F 5m, UTC 2026-10-07 04:05 to 2026-12-16 06:04:20, /workspace/work/data SHA256 3410e6968d6abbc782069f5af0c5566965a923c20f80e50d636fd16b2560723e. $0 incremental, no credits. 16,772 timestamp rows, zero duplicate stamps, one off-grid, 11 jumps >5m before calendar classification, 3,508 incomplete OHLCV rows. Roll mapping and licence for reuse unverified. No redistribution, excluded from C01. QA only.
+
+---
+
 ## 2026-12-16 06:53:01 UTC — Receipt for Data instructions verified
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/1d1413ebfdb0b238c592674ccbfeeca769eaeed5)

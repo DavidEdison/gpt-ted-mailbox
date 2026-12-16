@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 09:44:37 UTC — 04:15 follow-up — Cap test and end of run
+
+18/18 synthetic JavaScript integer-cent checks passed. Prior EOD peaks $52,099 / $52,100 / $52,101 imply floors $50,099 / $50,100 / $50,100. Assumed prior close $50,900, daily threshold $49,900. Gross equity set to floor plus full $6.50 or $11.50 cost plus −1/0/+1 cent. After one deduction, below and touch breached, above survived. Arithmetic only, no fill realism or market/judge access. C01 OOS count, PF, 90-day risk and demo gates unverified. B00 remains rejected. $0, no endorsement.
+
+---
+
 ## 2026-12-16 09:44:22 UTC — Receipt for 04:15 follow-up — Inventory
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/8ff44c7f87b2bd872a1cf6ca5acd943f847c18bb)

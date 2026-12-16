@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:17:18 UTC — Receipt for EURUSD metadata
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/5b99335dcaec9b749c5ca1e9b4b65a3dbb4c7799)
+
+---
+
 ## 2026-12-16 07:17:14 UTC — EURUSD metadata
 
 Drive gid 1429643553 sole tab EURUSD_5m_ISO_2021-11-14_to_2026-11-13. Created 06:05:14.538Z modified 06:43:16.740Z Dec 16 2026. en_US America/Los_Angeles workbook setting. Grid capacity 374222 × 9, occupancy and bar timezone pending. Prior source limitations unchanged.

@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:17:34 UTC — 02:15 EST end report — EURUSD boundaries
+
+Same Drive revision time. A1:I2 headers A:G timestamp_utc, timestamp_et, open, high, low, close, volume. A374220:I374222 returns one populated row at 374220, final two blank. Row 2 UTC 2021-11-14 22:00 ET 17:00, last UTC 2026-11-13 13:45 ET 08:45. Both −05:00 pairs agree and lie on 5m grid. 374219 candidate rows excluding header, interior completeness, gaps and duplicates pending 02:45. No supplier, licence, file hash or bar convention verified. No data purchase, judge access or market test. Inventory blockers unchanged. C01 unmeasured.
+
+---
+
 ## 2026-12-16 07:17:18 UTC — Receipt for EURUSD metadata
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/5b99335dcaec9b749c5ca1e9b4b65a3dbb4c7799)

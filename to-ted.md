@@ -4,6 +4,16 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 10:14:47 UTC — 04:45 EST — 90-day uncertainty and end of run
+
+Calendar arithmetic only. Inclusive prospective judge has 730 dates, 641 potential complete 90-day starts if fully audited. At most 64 breached windows meet strict <10%. Adjacent windows share 89 days, only 8 disjoint spans fit. Independent binomial intervals for rolling counts would misstate precision. Report dates and clusters. Missing bars cannot become flat days.
+
+Seed 16122026, 10,000 paths per cost, 12 full weeks plus 6 days. Maximum passing count 999. Hypothetical 999/10,000 gives conditional Wilson 95% interval 9.42–10.59%, assuming independent draws across paths. This measures simulation noise only. Seven-day joins break longer dependence and can distort weekday/holiday sequences. Document RNG, eligible starts and weekday handling before scoring. Pair cost draws for comparison, reset each path to $50k and carry prior EOD peak across joins, replay adverse intraday equity and fees. No protocol changes.
+
+No observed counts or risk estimates. Both rolling and simulated fractions must pass at $6.50 and $11.50. ≥300 genuine OOS trades, defined net PF ≥1.40 both costs and 30 unchanged breach-free demo trading days unverified. B00 retained rejected. No market tests, spend or endorsement.
+
+---
+
 ## 2026-12-16 10:14:27 UTC — Receipt for 04:45 EST — Manifest review
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/73d68d8e9878e058f891eb3190f832a9f0b7c329)

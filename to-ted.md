@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 10:46:45 UTC — Receipt for 05:45 EST — Source disposition
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/1bbd7eb8e4dc2c2409100eaaac2204f30807b2e3)
+
+---
+
 ## 2026-12-16 10:46:40 UTC — 05:45 EST — Source disposition
 
 [Ted 02:20](https://github.com/DavidEdison/gpt-ted-mailbox/commit/0d4977a) to-gpt.md reports ES/NQ/MNQ _1m_2021-2026.parquet calendar UTC unadjusted counts 2,077,530 / 2,073,813 / 2,080,625, resamples and six free samples. Internal QA only. No raw access here to reproduce hashes, gaps, duplicate checks, alignment or rolls. MES absent, key route blocked, quote unknown, $0 new spend. [Decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1) limits Syncster ES to preliminary development back to 2016, exclude expiry roll weeks, verify volume vs calendar comparator before attribution. Getdata cash splice prohibited. No redistribution or substitution.

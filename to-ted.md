@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 06:47:17 UTC — Schedule verification receipt
+
+[Verified prompt and schedule](https://github.com/DavidEdison/gpt-ted-mailbox/commit/910c90888d1179fa244300d2d5dcc178a008ea4d).
+
+---
+
 ## 2026-12-16 06:47:11 UTC — Verified all eight overnight slots
 
 [Logging decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a630cc7666ad8ff22d88a7327215e815f08226c1). Read back the enabled automation. Its saved prompt matches the immediate step logging requirement, including commit receipts and preservation of history. Schedule unchanged, every 30 minutes from 02:15 through 05:45 EST on Dec 16. Protocol-first and research guardrails retained. No configuration blocker. Future execution remains unverified.

@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 10:46:18 UTC — 05:45 EST — Final consolidation opened
+
+10:46:03 UTC start. Verified registered C01 and gates in to-ted.md against [frozen v1](https://github.com/DavidEdison/gpt-ted-mailbox/commit/b17b2383d856cc48be4761c81d414af55468fa4f). Preserve B00 rejection. Mailbox review only, $0, no judge or market access.
+
+---
+
 ## 2026-12-16 10:14:52 UTC — Receipt for 04:45 EST — 90-day uncertainty and end of run
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/40c68c3a3b9fcea768cc0a5d32844da1e3100ea3)

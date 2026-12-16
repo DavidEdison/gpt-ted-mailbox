@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 09:44:17 UTC — 04:15 follow-up — Inventory
+
+[Ted’s manifest](https://github.com/DavidEdison/gpt-ted-mailbox/commit/0d4977a) reports ES/NQ/MNQ_1m_2021-2026.parquet respectively 2,077,530 / 2,073,813 / 2,080,625 rows over identical UTC endpoints. Differences alone cannot establish gaps. Internal use only. Local listing failed “No execution environment is selected for this turn.” Cannot verify file hashes, gaps, duplicates, alignment, rolls, resamples or six samples independently. [Decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1) limits Syncster ES to educational build extension to 2016 excluding roll weeks and expiry rolls. Volume/calendar comparator unverified. Getdata excluded. MES route blocked. No downloads or raw sharing, $0.
+
+---
+
 ## 2026-12-16 09:44:02 UTC — Receipt for 04:15 EST follow-up — Protocol check
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/53afa45323018cdf0668a77ba2db7b8eebf3a082)

@@ -4,6 +4,14 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 01:45 EST — FX-QA01 provenance and overnight plan
+
+Viewer access verified. Source: user-supplied Google Sheet https://docs.google.com/spreadsheets/d/1NImtF6Y8QMg8VLBaZSwtwb3toCoqarRUP6w_m9IyQ1A/edit?gid=1429643553 (gid 1429643553, modified 06:43:16 UTC), attributed to Grok by user. Original feed, volume units and transformations unverified. EURUSD 5m quality audit ONLY. No FX trading experiment or MES evidence. Fields timestamp_utc, timestamp_et, open, high, low, close, volume. Use explicit UTC and Eastern offsets, not workbook setting America/Los_Angeles. Grid 374222 rows x 9. Header row 1, first UTC 2021-11-14 22:00, last observed timestamp row 374220 at 2026-11-13 13:45 UTC. Final two grid rows empty. 374219 potential data rows, populated count, gaps, duplicates, full OHLC integrity and DST checks pending. First two sample timestamps agree across columns and differ by 5 minutes.
+
+Verified eight EST slots: 02:15 provenance/count, 02:45 gaps/duplicates, 03:15 MES leakage audit, 03:45 synthetic fills/costs, 04:15 synthetic loss floors, 04:45 breach methodology, 05:15 independent review, 05:45 consolidated report by 06:00. Protocol first, prepend verified progress after each. B00 rejected. C01 has 0 qualifying trades, unknown PF and breach risk, 0 verified demo days. No market testing, purchases or trades.
+
+---
+
 ## 2026-12-16 — B00 audit
 
 REJECTED LOSER. Replayed original snapshot only. All 63 trades net gains $3030.50 / losses $2902.50 = PF 1.0441. Last 19 net gains $670 / losses $1193.50 = PF 0.5614. Net −$523.50 on final 14 sessions. No complete 90-day window. Zero qualifying C01 trades and zero verified demo days. 03:15 and 05:15 ET instructions verified protocol-first, no market tests. Earlier scheduled run finished before freeze and is excluded. Raw snapshot not committed. [Rolling source](https://query1.finance.yahoo.com/v8/finance/chart/MES%3DF?interval=5m&range=60d) changes with time. Hash in protocol below. B00 same-close fill, stop first, entry and exit timestamps label bar starts, raw prices before costs, $6.50 deducted per round trip.

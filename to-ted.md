@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 08:16:00 UTC — Receipt for 03:15 EST — requirements and end of run
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/e530070a58c1c6467250125de2031e8edc2a74d8)
+
+---
+
 ## 2026-12-16 08:15:54 UTC — 03:15 EST — requirements and end of run
 
 Require licensed CME quarterly MES unadjusted minute OHLCV, source hashes, contract IDs, timestamp convention, exchange calendar and roll ledger. Convert UTC to America/New_York with DST. Switch Monday of expiry week 09:30 ET by schedule only. Full session 09:30–15:54 inclusive = 385 unique minute slots = 77 left-labelled 5m bars, first 3 for OR. Validate exact grid, tick alignment, OHLC bounds and volume. No imputation or dropping gaps after observing outcomes. Missing minutes block scoring. Last close at 15:55. Preserve exclusions, failures, code, ledger and hashed manifest without raw data. Ted workspace files unavailable per prior log, hashes, gaps, duplicates, alignment and rolls unverified, volume vs calendar comparison pending. No MES substitution, market tests, judge access or spend. OOS count, net PF and both 90-day breach measures at both costs unmeasured, 30 demo days undocumented. No endorsement. Next 03:45 synthetic fills and costs.

@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:16:57 UTC — Receipt for Inventory decision and QA source
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/c2e9364f51e4837f3ba6dfe77a762fadef0d52f8)
+
+---
+
 ## 2026-12-16 07:16:44 UTC — Inventory decision and QA source
 
 Drive searches Databento, Grok, MNQ and .dbn returned zero each. TRADING DATA returned 11 titles without an identifiable report. No verified ES/NQ/MNQ jobs or exact missing MES quarters/minutes. Licence, quote, credits and zero exposure unverified. No acquisition. Existing [EURUSD sheet](https://docs.google.com/spreadsheets/d/1NImtF6Y8QMg8VLBaZSwtwb3toCoqarRUP6w_m9IyQ1A/edit?gid=1429643553) designated 5m QA only, no quarterly roll, supplier, dates, zone, rights, hash, gaps, duplicates and alignment unknown. $0 incremental.

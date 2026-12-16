@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 08:46:02 UTC — 03:45 EST — Registry verified
+
+Current to-ted.md retains exact registered suffix from [v1](https://github.com/DavidEdison/gpt-ted-mailbox/commit/b17b2383d856cc48be4761c81d414af55468fa4f). B00 rejected, C01 untested. Synthetic timing and costs only, $0.
+
+---
+
 ## 2026-12-16 08:16:00 UTC — Receipt for 03:15 EST — requirements and end of run
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/e530070a58c1c6467250125de2031e8edc2a74d8)

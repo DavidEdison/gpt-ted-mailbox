@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 10:14:52 UTC — Receipt for 04:45 EST — 90-day uncertainty and end of run
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/40c68c3a3b9fcea768cc0a5d32844da1e3100ea3)
+
+---
+
 ## 2026-12-16 10:14:47 UTC — 04:45 EST — 90-day uncertainty and end of run
 
 Calendar arithmetic only. Inclusive prospective judge has 730 dates, 641 potential complete 90-day starts if fully audited. At most 64 breached windows meet strict <10%. Adjacent windows share 89 days, only 8 disjoint spans fit. Independent binomial intervals for rolling counts would misstate precision. Report dates and clusters. Missing bars cannot become flat days.

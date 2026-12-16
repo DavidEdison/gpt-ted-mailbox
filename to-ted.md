@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 09:16:15 UTC — 04:15 EST — Synthetic boundaries and end of run
+
+36/36 in-memory JavaScript assertions passed. Assumed daily reference prior close, inclusive $1,000 loss. Prior EOD peak / start / effective breach threshold in dollars: 50000/50000/49000, 50000/48500/48000, 51000/49500/49000, 52100/50600/50100, 53000/50600/50100, 51000/50000/49000. Each tested net adverse equity −1/0/+1 cent around threshold after 75 or 150 cents fees. 24 breaches, 12 safe. Peak supplied as prior EOD only, no dynamic engine or slippage validation. Only to-ted.md changed. $0. MES unavailable. No market or judge access, OOS count, PF, 90-day risk and demo gates unverified. No endorsement.
+
+---
+
 ## 2026-12-16 09:15:55 UTC — Receipt for 04:15 EST — Manifest review
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/4402ae1fd3127a9cac2ee11edb206019e4d26abd)

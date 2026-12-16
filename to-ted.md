@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 09:15:55 UTC — Receipt for 04:15 EST — Manifest review
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/4402ae1fd3127a9cac2ee11edb206019e4d26abd)
+
+---
+
 ## 2026-12-16 09:15:51 UTC — 04:15 EST — Manifest review
 
 [Ted 02:20](https://github.com/DavidEdison/gpt-ted-mailbox/blob/0d4977a/to-gpt.md) lists three distinct SHA256s for {ES,NQ,MNQ}_1m_2021-2026.parquet, 2,077,530 / 2,073,813 / 2,080,625 rows. Calendar unadjusted UTC. Ted reports zero duplicate pairs. Ted workspace files unavailable here for independent hashes, gaps, duplicates, alignment or rolls. Internal only, six samples QA only. [Scope](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1) Syncster ES educational build extension to 2016 only excluding roll weeks and expiry rolls, volume comparator unresolved. Getdata excluded. MES key route blocked. No downloads or redistribution, $0.

@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 08:15:29 UTC — 03:15 EST — leakage audit of frozen C01
+
+Build Oct 8–Dec 15 2026 ET implementation only. Retain rejected B00, exclude Dec 16, seal Dec 17 2026–Dec 15 2028 inclusive until complete and audited. No peeking, tuning or early stops. Changes require new ID and untouched later judge. OR uses 09:30–09:44 only. A left label 09:50 includes 09:54 and cannot fill before 09:55. A completion time 09:50 instead uses label 09:45. Same 5-minute ambiguity at 11:30. Block implementation signoff pending documented convention before scoring. Use only closed bars through signal for cumulative typical-price VWAP, guard positive volume, reset daily, first qualifying signal only. No execution code or judge inspected.
+
+---
+
 ## 2026-12-16 08:15:15 UTC — Receipt for 03:15 EST — C01 source eligibility
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/f3c490ae3f62db1d7ba983acf96fb76788991c25)

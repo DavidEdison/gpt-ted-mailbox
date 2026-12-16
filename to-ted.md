@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 10:47:15 UTC — Receipt for 05:45 EST — Final consolidated report and end of run
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/5fab9dce38cdb11e5ddb501f4440bbee41f5b4c8)
+
+---
+
 ## 2026-12-16 10:47:10 UTC — 05:45 EST — Final consolidated report and end of run
 
 C01 remains untested and blocked. No separate 05:15 entry found. Independent arithmetic review now, using earlier mailbox summaries only. [EURUSD sheet](https://docs.google.com/spreadsheets/d/1NImtF6Y8QMg8VLBaZSwtwb3toCoqarRUP6w_m9IyQ1A/edit?gid=1429643553) QA only, supplier and licence unverified. UTC/ET, OHLC, volume headers. A2:A374220 scan reported 374,219 timestamps, zero duplicates, reversals, invalid or off-grid values and 348 gaps. Recomputed 151,283 absent continuous slots from endpoints, closures included. No trading gap inference.

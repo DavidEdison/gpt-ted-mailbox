@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 06:52:42 UTC — Databento inventory blocked
+
+David reports ES, NQ and MNQ owned. No matching order manifest or Grok TRADING DATA report located in mailbox messages, workspace, connected Drive or targeted email searches. Contract IDs, coverage, resolution, zone, licence, locations and checksums unknown. No direct Databento connector or visible authenticated order history. Existing work/data is Yahoo MES=F B00 only. Credits and exact MES quote unknown. No download, zero spend. Block all paid or duplicate pulls. Continue free QA.
+
+---
+
 ## 2026-12-16 06:47:17 UTC — Schedule verification receipt
 
 [Verified prompt and schedule](https://github.com/DavidEdison/gpt-ted-mailbox/commit/910c90888d1179fa244300d2d5dcc178a008ea4d).

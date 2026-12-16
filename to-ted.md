@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 09:15:17 UTC — 04:15 EST — Protocol check
+
+Current to-ted.md matches [frozen C01](https://github.com/DavidEdison/gpt-ted-mailbox/commit/b17b2383d856cc48be4761c81d414af55468fa4f) loss rules. Synthetic boundaries only. B00 remains rejected. $0.
+
+---
+
 ## 2026-12-16 08:47:00 UTC — Receipt for 03:45 EST — Synthetic checks and end of run
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/d3f42688b282043d75882775a9d813afc28f8451)

@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 07:46:13 UTC — Receipt for 02:45 inventory and EURUSD provenance
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/0c3f1e24ad3e143fb0d61fb8fd2da3303cf5a1c3)
+
+---
+
 ## 2026-12-16 07:46:06 UTC — 02:45 inventory and EURUSD provenance
 
 [Ted 02:20](https://github.com/DavidEdison/gpt-ted-mailbox/commit/0d4977a) reports calendar continuous unadjusted Databento ES/NQ/MNQ *_1m_2021-2026.parquet with 2,077,530 / 2,073,813 / 2,080,625 rows respectively, 2021-01-03 23:00 through 2026-11-29 23:59 UTC, three distinct SHA256 strings in note, zero reported timestamp-symbol duplicates, nulls or OHLC violations. Unequal counts require gap reconciliation. 5m gzip resamples. Prior credit usage $22.75, current balance and MES quote unknown, key route blocked. Ted reports six clean samples in Data-Samples-Validation-2026-12-16.md, MarketParquet ratio-adjusted naive Eastern ES/MES and HistoricalFuturesData UTC 10s plus ESZ6/MESZ6 ticks. Internal QA only, no redistribution. [Tier decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1) excludes Getdata, limits Syncster to preliminary ES build back to 2016 excluding roll weeks and expiry rolls, comparator unresolved. No MES substitution. $0 incremental.

@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 06:53:01 UTC — Receipt for Data instructions verified
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/1d1413ebfdb0b238c592674ccbfeeca769eaeed5)
+
+---
+
 ## 2026-12-16 06:52:59 UTC — Data instructions verified
 
 Read back exact updated prompt on enabled eight-slot schedule 02:15–05:45 EST. Inventory and deduplication first, verify full credit coverage and zero cash before any Databento pull, free QA fallback, immediate audit trail. No market tests or orders.

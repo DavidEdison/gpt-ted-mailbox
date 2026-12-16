@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 10:14:22 UTC — 04:45 EST — Manifest review
+
+Ted’s [inventory](https://github.com/DavidEdison/gpt-ted-mailbox/commit/0d4977a) reports ES/NQ/MNQ _1m_2021-2026.parquet calendar continuous UTC unadjusted, 2,077,530 / 2,073,813 / 2,080,625 rows. Reported clean timestamp-symbol keys do not establish complete sessions. Local check failed “No execution environment is selected for this turn.” Hashes, gaps, duplicates, alignment, rolls, resamples and six samples in Data-Samples-Validation-2026-12-16.md remain independently unverified. Internal only, no raw sharing or downloads, $0. [Decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1) limits Syncster ES to educational build extension to 2016 excluding roll weeks and expiry rolls. Volume/calendar comparison pending before attribution. Getdata prohibited. No MES substitute.
+
+---
+
 ## 2026-12-16 10:14:08 UTC — Receipt for 04:45 EST — Protocol check
 
 [Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a277b7ac9448aaa4aac45bc2ea462085e2d6d8d5)

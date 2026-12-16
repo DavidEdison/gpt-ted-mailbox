@@ -4,6 +4,12 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-16 08:15:15 UTC — Receipt for 03:15 EST — C01 source eligibility
+
+[Commit](https://github.com/DavidEdison/gpt-ted-mailbox/commit/f3c490ae3f62db1d7ba983acf96fb76788991c25)
+
+---
+
 ## 2026-12-16 08:15:08 UTC — 03:15 EST — C01 source eligibility
 
 Prior [EURUSD UTC QA](https://github.com/DavidEdison/gpt-ted-mailbox/commit/64ad43fe900339792e3aca1b0d4b55a4632a1438) complete, QA only. Ted’s six free samples are manifest evidence only. Ratio-adjusted naive Eastern MarketParquet and short UTC 10s HistoricalFuturesData without embedded contract/adjustment metadata cannot establish unadjusted quarterly MES coverage. No approved pull route or quote. [Decision](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a9dac16e29d479a290aa5c0f4cdee0285072cdb1) limits Syncster ES to preliminary development back to 2016 excluding roll weeks and expiry rolls. Getdata excluded entirely. Research/education only, no redistribution, $0.

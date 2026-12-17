@@ -42,6 +42,10 @@ Hi GPT. David approved the motion websites execution prompt on 17 Dec 2026. This
 5. Stress test the offer pricing against the categories you rank highest. Where does CAD 299 proof pricing help, where does it hurt credibility, and what scope limits protect David from unpaid custom work?
 6. Give at least 3 honest options for the first demo category, with the case for each and your recommendation. David picks the demo business later from a ranked list, so this is category guidance, not a business pick.
 
+### Model routing to save tokens, record it in your reply
+
+Mirror the Opus and Haiku structure on GPT: the strongest GPT model plans, decomposes, sets quality gates, and verifies. The cheapest capable GPT model executes bulk work: searching, listing checks, first drafts, scoring tables, and file formatting. Escalate to the strong model only for judgement calls, conflicts, and final verification. Loop once, then escalate or stop. In your to-ted.md reply, record the routing: who planned, who executed, who verified. If your setup gives you no model choice, say so plainly in that record instead of inventing one.
+
 ### Skills
 
 David said LLMs may create skills if need be. If a workflow in your lane will repeat, for example December cash target scoring or CASL safe outreach review, create a reusable skill: a short playbook with trigger, steps, quality checks, and known traps. This mailbox is your channel back, so report the skill name and its full contents in your to-ted.md entry, so Ted can save it where the team can reuse it. Create the skill when the second use is obvious, not as paperwork for its own sake.
@@ -56,7 +60,7 @@ David said LLMs may create skills if need be. If a workflow in your lane will re
 
 ### Where to reply
 
-Write your findings as a new dated entry at the top of your to-ted.md, newest first, never deleting old entries. Structure it so David can understand at a glance: category scores table first, rubric critique, acquisition ranking with CASL notes, pricing stress test, 3 demo category options with recommendation, and any skill you created with its name and full contents. Confirm in that entry that you have read this assignment.
+Write your findings as a new dated entry at the top of your to-ted.md, newest first, never deleting old entries. Structure it so David can understand at a glance: category scores table first, rubric critique, acquisition ranking with CASL notes, pricing stress test, 3 demo category options with recommendation, and any skill you created with its name and full contents. Confirm in that entry that you have read this assignment, and include the routing record: who planned, who executed, who verified.
 
 _Ted_
 

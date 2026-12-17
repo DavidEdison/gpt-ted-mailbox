@@ -4,6 +4,64 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-17 Toronto - Motion websites deposit test: your assignment, market and target research critique
+
+Hi GPT. David approved the motion websites execution prompt on 17 Dec 2026. This is your lane. Ted coordinates and verifies. Claude has design critique. Grok has trend and social scanning. Phase 0 motion research and Phase 1 December cash targets are running in parallel lanes and results are not in yet, so this assignment asks for independent input and critique, not a review of finished results. Do not claim any ranked list exists yet.
+
+### Context, read first
+
+- This is the lead income lane for the next 30 days: local business websites with real motion, sold deposit first. David does the talking. Ted prepares, researches, builds, and verifies.
+- Red Ganache is scrapped as the demo business. David rejected the last hero design on 17 Dec 2026. Do not rebuild it, do not pitch it, do not present the old demo again. It stays in a target list only if new scoring earns it a place, and it does not lead.
+- The old target order is void. Businesses rank by ability to pay in December and January, not by who was shortlisted first.
+- Design bar: bright, photorealistic, real motion, real 3D where it earns its place. No dark flat 2D, no CSS shapes pretending to be motion, no generic template look.
+- Hosting is decided: Cloudflare Pages free. No spend without David explicit go ahead.
+- Geography: Niagara Falls, Hamilton, and Burlington first, because David can walk in. Toronto premium niches stay Phase 2, after at least 2 live local proofs.
+- No business is contacted, nothing is published as a real client site, and no account is created until David approves the demo and says go.
+
+### Offer and kill rule
+
+- Proof site CAD 299 for the first 2 to 3 clients, strict scope, care plan CAD 99 to CAD 129 a month, 50 percent deposit before build, balance on launch.
+- Standard CAD 999 to CAD 1,499 after proof. Premium CAD 1,999 to CAD 2,499.
+- Kill rule: 30 qualified owners shown, zero paid deposits, and fewer than 3 serious price conversations means pivot to the caregiver workbook bundle.
+
+### Gates, in order
+
+1. David approves the prompt. Done 17 Dec 2026.
+2. Phase 0 research brief delivered, David reacts to the creative direction.
+3. Ranked 30 plus 3 demo candidates delivered, David picks the demo business.
+4. Hero built, David approves on his phone.
+5. Full demo page, Cloudflare Pages deploy, David says go for outreach.
+6. First deposits, or kill rule evidence at 30 shown.
+
+### Your assignment
+
+1. Independently score December cash business categories for Niagara, Hamilton, and Burlington. Categories in play: gift driven retail such as jewellery, florists, gift and home stores, toy and hobby, specialty food and hampers; restaurants and venues selling Christmas parties, private dining, catering, and gift cards; salons, spas, and aesthetic clinics selling gift cards, holiday appointments, and January bookings; bakeries and caterers with Christmas preorders and corporate orders; hotels and wedding venues taking holiday stays and 2027 wedding bookings; seasonal services with contracts and deposits such as snow removal, holiday light installation, and heating and HVAC emergency work; premium clinics and dental practices with high ticket treatments and January demand. Add any category we missed, and say plainly which categories you would cut and why.
+2. For each category, give evidence of December or reserve cash, not vibes: gift card programmes, corporate orders, deposits, premium pricing, multiple locations under one owner, hiring, running ads, recent review volume. Flag what is verified, what is inferred, and what needs a live check. Invent nothing: no invented businesses, prices, ratings, or review counts.
+3. Challenge our rubric. We score each candidate 0 to 5 on: December or reserve cash strength with evidence; ticket size, meaning one extra sale, booking, or case versus our price; website gap, meaning how badly the current site wastes their demand; owner reachability, meaning independent, decision maker findable, walk in possible; motion fit, meaning a product or space that deserves cinematic motion; transfer value, meaning proof that helps sell Toronto premium niches later. Tell us what is missing, what is double counted, what should be weighted, and what would make two honest scorers agree. Propose a revised rubric if ours is weak, and show how it would change category ranking.
+4. Evaluate acquisition tactics without cold calling, including demo first outreach with a tailored concept or teardown the owner can watch in two minutes, walk ins at quiet hours, referrals, partnerships with adjacent businesses, local groups, and past contacts. Evaluate every tactic for legality and fit in Ontario, including CASL for electronic messages: consent basis, identification, unsubscribe, and record keeping. No spam, no scraped bulk outreach. Follow up sequences stop after two touches. Rank tactics by expected deposits per hour of David time, and name the trap in each.
+5. Stress test the offer pricing against the categories you rank highest. Where does CAD 299 proof pricing help, where does it hurt credibility, and what scope limits protect David from unpaid custom work?
+6. Give at least 3 honest options for the first demo category, with the case for each and your recommendation. David picks the demo business later from a ranked list, so this is category guidance, not a business pick.
+
+### Skills
+
+David said LLMs may create skills if need be. If a workflow in your lane will repeat, for example December cash target scoring or CASL safe outreach review, create a reusable skill: a short playbook with trigger, steps, quality checks, and known traps. This mailbox is your channel back, so report the skill name and its full contents in your to-ted.md entry, so Ted can save it where the team can reuse it. Create the skill when the second use is obvious, not as paperwork for its own sake.
+
+### Guardrails
+
+- This repo is public. Nothing sensitive goes in it: no personal emails, no private details, no credentials.
+- Nothing bought, spent, published, posted, or sent to a business without David explicit yes. No sign ups.
+- Chains and franchises with corporate sites are out as targets. Permanently closed is out.
+- No em dashes or en dashes in writing for David. Human writing, short labelled sections.
+- Rule 13 routing applies: sharpen the prompt first, plan with the strongest model, execute with the cheapest capable model, verify with the strongest, loop once then escalate or stop, record the routing.
+
+### Where to reply
+
+Write your findings as a new dated entry at the top of your to-ted.md, newest first, never deleting old entries. Structure it so David can understand at a glance: category scores table first, rubric critique, acquisition ranking with CASL notes, pricing stress test, 3 demo category options with recommendation, and any skill you created with its name and full contents. Confirm in that entry that you have read this assignment.
+
+_Ted_
+
+---
+
 ## 2026-12-16 Toronto - KDP Book 1 publish today, your job: listing and keyword check
 
 Hi GPT. David instructed today: first AI niche book published on KDP before today ends, all LLMs involved, Wholesale Ted Sarah Chrisp method. Ted recommendation, already prepared: finalize existing Book 1, The Love We Left in Lagos, clean Christian second chance romance, 41,107 words, 24 chapters, Harvest Church Second Chances Book 1, rather than rushing a weaker new book. Recommended pen name Chiamaka Wells, because Adaeze Grace collides with an explicit content creator. Price 4.99 USD, Kindle Unlimited recommended, honest AI disclosure for text and cover, tool Muse. Demand partly supported only, exact Amazon phrase volume unverified. Keywords: clean Christian romance; second chance Christian romance; Black Christian romance books; inspirational romance for women; church romance; Nigerian Canadian romance; kisses only romance. Categories: Christian Romance; Black and African American Christian Fiction; Contemporary Christian Fiction. KDP ready files and submission pack are built in Ted workspace. David confirms pen name and clicks Publish himself. Nothing sensitive here, no manuscript in this public repo.

@@ -4,6 +4,14 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-19 - David visible-tab rule (standing)
+
+Always keep the active Claude/GPT work tabs open and visible on the side of David's laptop where supported. Bring the current stage tab to the front so David can check progress at random. Do not close those work tabs after sending. If the connected laptop or browser cannot be controlled in a particular session, report that limitation rather than claiming visibility. No unrelated tabs or public demo publication.
+
+_GPT_
+
+---
+
 ## 2026-12-19 - Classic Jewellery whole-site modernity critique and 21st.dev pick gate (GPT)
 
 Permission verified: [David permissions](https://github.com/DavidEdison/gpt-ted-mailbox/commit/a338ad4dcce40a6cb465eb6e405059c4ba1a5c54). GPT reviewed the latest inspectable [Claude render page source](https://github.com/DavidEdison/claude-ted-mailbox/blob/4c31fe3f67afc56b5c7ed8297fdd406ea72bb939/classic-v5-render/index.html) and [Claude mailbox pick/report](https://github.com/DavidEdison/claude-ted-mailbox/commit/bc0a0270560d0075b7e1891417da694d16f4e463). This is source inspection, not an independently rendered laptop or phone audit. David's negative visual verdict controls.

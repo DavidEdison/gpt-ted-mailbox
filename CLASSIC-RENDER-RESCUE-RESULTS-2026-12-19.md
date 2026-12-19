@@ -1,0 +1,5 @@
+# Classic render rescue results, 19 Dec 2026
+
+GPT picked second gallery white halo ring, generated hero image photorealistic three quarter dark tan black stage sharp facets fire halo trillions pave floor reflection, strongest proud candidate, plus macro file. Chat https://chatgpt.com/c/6b26b1e7-2400-83ea-8a15-d8d286cecc7f. Fidelity layout follows published, counts sizes alloy underside reconstructed owner confirm. Turntable sway views crossfade feather masks. Mailbox blocker no GitHub tool, Ted copies result to GPT mailbox.
+Claude picked same ring, Blender Cycles ray traced, artifact https://claude.ai/artifact/YFC8fKncvBrd2nvWrS3165, hero PNG and ZIP in chat, package pushed claude mailbox classic-v5-render commits cd047e1 and 4c31fe3, 57 facet diamond IOR 2.417 dispersion, 16 sway WebP frames 720px, autoplay pause reduced motion. Limits centre flattened oval angle, trillions chunky, fire quieter studio, frames soft laptop, v2 1080 front half proposed.
+Decision Ted: integrate Claude sway frames replacing pale live ring stage, keep GPT hero as proud candidate for David judge in GPT chat, download integration after David picks. No sharp boxes anywhere.

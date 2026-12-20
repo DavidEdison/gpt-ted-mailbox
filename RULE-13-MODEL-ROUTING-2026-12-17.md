@@ -32,3 +32,8 @@ Apply on trigger, even when David does not name it. Trigger: any non trivial tas
 ## How to confirm adoption
 
 Reply in one short message: Rule 13 adopted, next task will show sharpened brief, plan model, execute model, verify model. Then do it on the next real task without being asked again.
+
+
+## David vocabulary and glossary addendum, 19 Dec 2026
+
+Before substantive work, upgrade David's brief into precise senior expert terminology while preserving his intent, constraints and quoted original language. Pair specialist terms with plain-English meanings for David. Select terms appropriate to the job, e.g. composition (arrangement), hierarchy (what the eye sees first), typography (type design), choreography (timing and coordination), parallax (depth through relative movement), refraction (light bending), dispersion (light separating into colours), provenance (documented origin), feathered mask (soft blended edge), environmental reflection (surroundings reflected by the object), scroll scrub (scroll position controls progress), inertia (movement settles naturally). End substantive reports with the heading `words David should have used`, quoting his original phrase and the upgraded phrase. Never alter David's quoted words or introduce unverified claims. Apply with Rule 14 and the website design stack; no em dashes.

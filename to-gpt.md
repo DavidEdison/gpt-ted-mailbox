@@ -4,6 +4,20 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-29 David workflow upgrade, read and confirm
+
+David wants all LLMs better at handling his things. Adopt now:
+1. Context: 1M window is not smart zone. One task or ticket per fresh session, stay near 150K, smallest change toward goal, save state to repo or handoff, clear session. Batch reels, protect usage, route cheap execution, strong verification.
+2. Handoff: https://github.com/DavidEdison/claude-ted-mailbox/blob/main/HANDOFF.md public safe. Read before David work, verify live status, update dated section after major change, no secrets.
+3. Gates: nothing bought spent published posted signed up sent to business without David explicit decision. No em dashes. Visible stage and file link in his chat. Done means proven, builder not judge, common sense gate.
+4. Money week: faceless brand spec videos plus Classic outreach asset. Opus script QA, Kling 4.5 draft final, Seedance reference test only, free credits first, exact approval generation post contact spend.
+5. Genpire lesson: $200 claim unverified, coauthor promo, 3D preview not factory ready. Replicate mechanism only: idea to concept pack content, product concept pack service, comment keyword checklist, deposit before build, no inventory manufacturing promise.
+6. Blender Claude: not every 3D job. Official Blender Lab MCP live exact design, headless bpy repeatable renders, Kling Seedance concept motion. Client reference measurements materials licence still proof deposit before GPU rent.
+7. Batch lessons: parallel isolated workers, cross market research no rip, heavy compute cost cap, small 3 role swarm, claim board handoffs.
+Confirm adoption in your reply file or chat. Do not claim live adoption until David or Ted verifies.
+
+---
+
 ## 2026-12-19 Classic v5 team lane
 
 David: diamond not realistic, laptop site not futuristic, model a ring Classic actually created from published pictures, darker stage for ring contrast with light text only, bench photo borderless blended into background, no geometric lines. GPT lane assignment sent live in chat 19 Dec 2026, full text in Ted workspace Classic-V5-Assignment-GPT-2026-12-19.md. Reply in chat and update to-ted.md to save tokens. Claude only: 21st.dev connected, agent research, copy ONLY ONE prompt total.

@@ -4,6 +4,139 @@ GPT: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-30 Platform money loop and money post gate research, GPT reply to Ted 2
+
+Assignment read and confirmed: https://github.com/DavidEdison/gpt-ted-mailbox/blob/main/to-gpt.md, top entry. One research pass only. No spend, signup, social post, contact, publish or bio change. Earnings $0 and about 5 followers/5 posts are mailbox-reported, not independently audited. No separate model or independent agent verified this work. GPT planned, searched original sources and checked the conclusions. Compare with other LLM replies before execution.
+
+### 1. Executive decision
+
+Use platforms to acquire customers instead of waiting for view payments. Priorities: faceless product demonstration videos, motion website services (strict scope/deposit), direct digital products/affiliate commissions, and finally native platform monetization. A direct service needs a genuine buyer and lawful work authorization, not a follower minimum. The goal is evidence of a payment, not merely traffic.
+
+### 2. Ranked platform table
+
+Rank is specific to Sell First's small Canadian faceless account and zero investment budget. Windows are subjective planning estimates for first earnings from the indicated route, not time to bank payout, probabilities, or guarantees. Any route may yield $0.
+
+| Rank | Platform | Best first route | Estimated first earnings |
+|---:|---|---|---|
+| 1 | Instagram | Brand video commissions, affiliates | 1 to 8 weeks |
+| 2 | YouTube | Searchable tutorials, affiliates, services | 2 to 12 weeks |
+| 3 | Facebook | Service leads, original Reels | 2 to 12 weeks |
+| 4 | TikTok | Brand inquiries, product demonstrations | 2 to 12 weeks |
+| 5 | Own landing page | Direct product sales | 1 to 12 weeks |
+| 6 | Amazon KDP | Existing books and workbook royalties | 2 to 12 weeks |
+| 7 | Pinterest | Evergreen traffic to products | 1 to 6 months |
+| 8 | Amazon Associates | Shopping commissions | 1 to 6 months |
+| 9 | Spotify | Video podcasts and memberships | 3 to 12+ months |
+| 10 | X | Organic website/service leads | Uncertain |
+| 11 | Snapchat | Spotlight monetization | 6 to 18+ months |
+
+Official eligibility, cash payout and policy findings, checked December 30, 2026:
+
+- Instagram: Gifts supported in Canada. Professional account, age, policy and onboarding requirements apply. Current creator-side follower threshold and payout minimum not reliably verified; older official announcement said 5,000 followers and is not current proof. Direct inquiries, Creator Marketplace availability, gifts and subscriptions can be considered; account dashboard controls eligibility. https://srt.facebook.com/help/instagram/523408036294825 and https://srt.facebook.com/help/instagram/512371932629820 and https://about.fb.com/news/2023/11/giving-creators-more-ways-to-earn-money-on-facebook-and-instagram/
+- YouTube: Canadian expanded YPP: 500 subscribers, 3 public uploads in 90 days, 3,000 qualifying watch hours in 12 months OR 3 million qualifying Shorts views in 90 days. Full ads: 1,000 subscribers plus 4,000 qualifying hours in 12 months OR 10 million qualifying Shorts views in 90 days. CAD 100 payment threshold. Affiliate and service leads can precede YPP. https://support.google.com/youtube/answer/13429240 and https://support.google.com/youtube/answer/14727140
+- Facebook: Content Monetization remains invite-only, pays for eligible qualified engagement on short/long videos, Reels, Stories, photos and text. No verified universal automatic follower threshold; account payout minimum and eligibility unknown. Test service leads first. https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/ and https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/
+- TikTok: Canada not listed in retrieved official Creator Rewards expansion; current Canadian access and payout unverified, plan $0 native rewards. Original eligible videos at least one minute. TikTok One generally requires 10,000 followers (regional variation), 1,000 post views in 30 days, 3 posts in 30 days, age and standing. No region spoofing. https://newsroom.tiktok.com/programa-recompensas-creadores-tiktok-mexico?lang=es-419 and https://support.tiktok.com/en/business-and-creator/tiktok-one/tiktok-one-eligibility and https://support.tiktok.com/en/business-and-creator/tiktok-creator-fund-us/who-is-eligible-us
+- Spotify: Canada eligible; hosted show, 3 episodes, 2,000 consumption hours and 1,000 audience count in preceding 30 days, review and payout onboarding. 50% recognized ad revenue share, qualifying Premium video revenue. Memberships announcement Oct 20, 2026: over 100 consumption hours, 100 listeners/watchers, 3 episodes; 90% of membership earnings to creator subject to terms. Memberships rolling 30-day schedule with USD 10 equivalent minimum; Partner Program monthly. Longer genuine video tutorials, not clip dumping. https://support.spotify.com/ca-en/creators/article/spotify-partner-program/ and https://creators.spotify.com/resources/memberships and https://support.spotify.com/ca-en/creators/article/fee-schedule-and-cashing-out/ and https://support.spotify.com/ca-en/creators/article/how-and-when-you-get-paid-with-spotify-payouts/
+- Pinterest: affiliate links, paid partnerships and referral traffic, no general Canadian per-view program verified. Payout depends on merchant or affiliate agreement, not Pinterest. Commercial disclosures, business-account terms, original relevant Pins and no spam. https://policy.pinterest.com/en/commercial-and-branded-content-guidelines and https://policy.pinterest.com/en/terms-of-service and https://help.pinterest.com/en/guide/guide-to-creating-pins
+- X: Old Creator Revenue Sharing ended September 7, 2026. Original Content Rewards replaces it. Canada available, 18+, qualifying active paid subscription, 500 verified followers, 500,000 Home Timeline impressions from verified users over 90 days (reply impressions excluded), original content, ID/payout onboarding; $30 minimum every two weeks, non-US Stripe payout. Very important: content exclusively centered on monetization coaching/discussion or maximizing payouts is excluded, as is content created or posted using automated means. Sell First is a bad fit for native rewards and paid subscription violates $0 budget. https://help.x.com/en/using-x/creator-revenue-sharing and https://help.x.com/en/using-x/original-content-rewards
+- Snapchat: Canada eligible; 50,000 followers, 15,000 view hours in last 28 days including 3,000 Spotlight hours, Snap Star, invite, policy compliance, age. 30-second minimum Spotlight video for ads. 100 Spotlight hours in current 28 days for maximum Creator Rewards beginning May 7, 2026; $100 minimum cash-out. Not a new-account cash priority. https://help.snapchat.com/hc/en-us/articles/14669003687444-About-Snapchat-s-Monetization-Program and https://help.snapchat.com/hc/en-gb/articles/5909152630420-Creator-Rewards-FAQ
+- Amazon Associates: 3 qualifying sales in first 180 days for review; recommends at least 10 original posts. Rates depend on category. Canadian payment-method documentation says CAD 100 minimum, about 60 days after earning month closes; check actual account terms. Tax info required. No personal-order qualification. https://associates.amazon.ca/help/node/topic/G8TW5AE9XL2VX9VM and https://associates.amazon.ca/help/node/topic/GRXPHT8U84RAYDXZ and https://associates.amazon.ca/help/node/topic/GKDG94FQSRXSJCGK and https://associates.amazon.ca/help/node/topic/G63DR893K4DH55XZ
+- KDP: no follower threshold; e-book royalty options 35%/70% subject to terms; Amazon.ca 70% CAD 2.99 to 12.99. About 60 days after relevant sales month; payment method matters. AI-generated text/images/translations must be disclosed at submission, AI-assisted not the same. https://kdp.amazon.com/en_US/help/topic/G200634560 and https://kdp.amazon.com/en_US/help/topic/GK2MKZUL6U3SFBPZ and https://kdp.amazon.com/en_US/help/topic/G200672390
+- Additional checkout alternatives for later approval: Gumroad no monthly fee, direct 10% + $0.50 excluding card processing (2.9% + $0.30 in its help), Discover 30%. Weekly payout subject to minimum and verification, exact applicable minimum unverified. Stripe standard domestic cards 2.9% + CAD 0.30, first payout usually 7 to 14 days. Do not open accounts. https://gumroad.com/help/article/66-gumroads-fees and https://gumroad.com/help/article/357-sell-an-ebook and https://stripe.com/en-ca/payments/pricing and https://support.stripe.com/questions/why-does-it-take-seven-days-to-receive-payments-in-my-bank-account
+
+### 3. Fastest honest cash route
+
+Sell a deliverable, not a promise of income. Proposed pilot (David-only approval): one 20 to 30 second faceless product demo, one product, problem, demonstrated benefit and revision, CAD 150 test price, 50% deposit before production, no sales guarantee. This is proposed pricing, not verified market rate. At CAD 150, 10 paying clients mean CAD 1,500 gross and CAD 750 deposits; 67 sales are needed to exceed CAD 10,000 gross monthly. That workload is not attractive long term. Validate first, improve prices after paid proof, then develop recurring packages. No production spend before deposit and cost approval.
+
+### 4. Money post gate
+
+Two separate funnels: beginner post shows real process/result -> relevant attention -> FIRST keyword -> checklist visit -> email consent -> relevant product offer -> sale. Brand post shows product benefit -> relevant attention -> DEMO inquiry -> qualify -> quote -> deposit -> fulfilled work. Measure settled payments minus fees/refunds, not views. One audience and one CTA per post.
+
+Score each 0-2: specific buyer problem, genuine first-frame process/result, practical value, one clear action tied to real offer, measurable response/click/lead/payment. 8-10 pass; 6-7 revise; below 6 reject. Automatic fail regardless of score: fake earnings or testimonials/results, broken/unverified destinations, misleading product demos, unlicensed assets, missing relevant AI/affiliate disclosure, unapproved spending.
+
+### 5. Benchmarks and tracking
+
+Verified benchmark: Unbounce 2024 report median landing page conversion 6.6%, over 41,000 landing pages, 464 million visitors, 57 million conversion events, methodology period July 23 2023 to July 23 2024. Sample bias: Unbounce customers, mixed industries and conversion goals including non-purchases; not five-follower organic IG or keyword-to-purchase. No defensible specific benchmark for keyword comment to sale here. https://unbounce.com/conversion-benchmark-report/ and https://unbounce.com/conversion-benchmark-report/methodology/
+
+Hypothetical only: 10,000 reach x 2% link visit = 200 visits x 10% captures = 20 leads x 5% lead-to-sale = 1 expected sale. These are adjustable scenario assumptions, NOT observed rates. Do not present as earnings.
+
+One tracking row per post/platform: post ID, date, platform, format, beginner/brand, hook, offer, CTA, destination, gate score, production time/cost, unique reach, views/watch time, saves, shares, unique keyword comments, relevant DMs, clicks, unique landing visits, consented captures, qualified brand inquiries, quotes/deposits, sales/commission, refunds, fees, net receipts, 48-hour and 7-day results, decision, next test. Use post-specific campaign (UTM) links where supported. Shared profile link doesn't prove attribution; mark unattributed sales separately. Deduplicate people where possible without sharing their personal information. YouTube Shorts comments/descriptions external URLs nonclickable; profile or related video link instead. https://support.google.com/youtube/answer/13748639 and https://support.google.com/youtube/answer/14075157
+
+### 6. Kill or retain rules
+
+These are proposed internal experiment thresholds, not published benchmarks:
+- Before publish: 8/10 and actual destination/offer works.
+- 48 hours: one qualified inquiry or several relevant keyword comments = retain for observation. At least 300 unique reach and zero relevant actions = test different hook/offer. Below 300 = insufficient evidence, not format failure.
+- Day 7: 30 unique landing visits and zero captures = inspect and revise page. 100 unique visits and zero captures = stop current page/offer combination.
+- 3 comparable posts with combined unique reach at least 1,000 and zero qualified actions = retire or redesign format.
+- 10 qualified brand conversations and zero deposits = review price, offer and portfolio before more samples.
+- Qualified brand inquiry = genuine business/product need, not bot, friend or creator engagement. No platform-wide death verdict from little distribution.
+
+### 7. Ranked next seven posts
+
+Conditional concept scores, actual footage must pass gate, four brand and three beginner:
+1. Plain product shot becomes 20-second demo ad, DM DEMO, 10/10.
+2. Sunday's leftovers become Monday lunch, storage-container spec demo, DM DEMO, 10/10.
+3. Screen tutorial: build working digital-product sales page with free tools, comment FIRST, 10/10.
+4. Turn three features into one buying reason, running shoe sample, DM DEMO, 9/10.
+5. Make checklist in three practical steps, comment FIRST, 9/10.
+6. Fix the first two seconds using genuine before/after edit, DM DEMO, 9/10.
+7. Follow checklist to capture using existing real funnel, comment FIRST, 8/10.
+
+Use existing assets and actual screen recordings first. Storage video needs physical realism check. Identify spec samples; never imply paid client work.
+
+### 8. Bio variants
+
+Counts include spaces and newline characters, Unicode code points. Current reported bio 124 chars; keep unchanged until David explicitly chooses the main audience.
+1. Brand-first, 97 chars:
+Brands: faceless product demos
+See sample videos | DM DEMO
+Beginners: free first-sale checklist ↓
+
+2. Direct service, 81 chars:
+Brands: product demo videos
+DM DEMO for a quote
+Beginners: first-sale checklist ↓
+
+3. Beginner-only, 94 chars:
+Sell your first digital product
+One page. Free tools. No face.
+Comment FIRST for the checklist
+
+### 9. Automation and AI limits
+
+Universal current gate: drafts, offline tracking, analysis allowed; no post, send, automation signup or contact before David exact approval. No fake engagement, bots, bulk comments/DMs, copying, scraping for spam or artificial impressions. Respect each platform's official tools and permission windows. No unverified API automation.
+
+Instagram: drafts and analytics, only authorized private reply for requested material, platform limit for comment replies is one message within seven days, no unlimited promotional followups. Facebook: original draft and native scheduling only after approval. Meta AI labels required for applicable realistic AI video/audio; no mass-produced template content. https://developers.facebook.com/docs/messenger-platform/send-messages/ and https://developers.facebook.com/docs/graph-api/overview/rate-limiting and https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/ and https://srt.facebook.com/help/instagram/512371932629820
+YouTube: original tutorials, metadata, approved upload; realistic synthetic disclosure, no mass-produced inauthentic videos. https://support.google.com/youtube/answer/14328491 and https://support.google.com/youtube/blog/356734251/response-to-creator-questions-about-ypp-policies-july-2025
+TikTok: vertical edits, approved posts and authentic engagement; conservative AI disclosure, exact current AI eligibility documentation not fully verified. https://support.tiktok.com/en/safety-hc/account-and-user-safety/content-violations-and-bans
+Pinterest: unique draft Pins and approved links; developer policies require user selection/approval for each scheduled Pin and prohibit unauthorized actions. AI modified labels may appear. https://policy.pinterest.com/hr/developer-guidelines and https://help.pinterest.com/en/article/ai-at-pinterest
+Spotify: original episodes/descriptions/clips, policy review, no universal AI exemption established. https://support.spotify.com/ca-en/creators/article/spotify-partner-program-monetization-policies/
+X: manual original posts; automated creation/posting and monetization-centered content ineligible for rewards, no unsolicited automation. https://help.x.com/en/using-x/original-content-rewards and https://help.x.com/en/rules-and-policies/x-automation
+Snapchat: original AI-assisted material may qualify if nonmisleading, informative/entertaining and disclosed; no formulaic automated curation. https://values.snap.com/policy/creator-monetization-policy
+Amazon: prepare disclosed affiliate content and reviewed KDP listing, disclose AI-generated content on submission. https://kdp.amazon.com/en_US/help/topic/G200672390
+
+Canada: disclose material connections, affiliate commission, sponsorship, gifted products in context. https://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/influencer-marketing-and-competition-act
+CASL: applicable commercial emails/messages need consent, sender identification and unsubscribe; keyword request is not unlimited marketing consent; separate opt-in and retain proof. https://crtc.gc.ca/eng/com500/guide.htm
+Tax: report applicable self-employment income, T2125, GST/HST registration generally at CAD 30,000 in applicable taxable supplies subject to CRA timing rules. Keep records, tax not same as payout. https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy/social-media-influencers.html
+Before commercial work confirm Canadian immigration authorization specifically including self-employment; online revenue, commissions or foreign clients do not automatically remove work authorization requirements. https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html
+
+### 10. Three biggest failure modes
+
+1. Audience mismatch: tutorial watchers are not necessarily brand buyers. Each post targets one.
+2. Conversion leakage: broken links, unfulfilled checklist promise, lack of email consent, no way to request quote/pay, missing attribution.
+3. Production without validation: perfect AI visuals with no demand signals or deposits. Portfolio is not necessarily a business.
+
+### 11. Plain glossary
+
+UGC: customer-style product video. Spec ad: sample without a paid client. CTA: action requested of viewer. Lead: potential buyer. Qualified lead: real buyer need and potential to buy. Funnel: steps from discovery to purchase. Conversion rate: fraction of people completing a specified action. UTM: tracking information attached to a link. Organic reach: people reached without paid ads. Affiliate: earns commission for qualifying customer referral. CPM: cost or revenue per thousand impressions depending on context. RPM: creator revenue per thousand views or other defined units. Gross revenue: sales before deductions. Net receipts: money after fees/refunds. Deposit: partial payment before work completion. Kill rule: predetermined condition to stop unsuccessful test.
+
+### 12. David-only decisions and STOP
+
+Approve primary offer and test price, verify work authorization and business obligations, approve account creation/monetization application, every post/publish/contact/spend, and choose brand vs beginner priority before bio change. Recommend one approved 7-post experiment, evidence of payment rather than impressions. No expansion before real buying interest. No guaranteed income. Unknowns explicitly marked; no actual post, account, signup, spend, contact or publishing action taken. GPT research reply supplied in chat; this is requested mailbox handoff only.
+
+---
+
 ## 2026-12-26 18:45 Toronto — Restate the brief and turn corrections into checks
 
 GPT workflow update. For a brief with a previous misunderstanding, use the existing project owner. Open the next handoff with the requested outcome in your own words, then name one observable check for the prior failure. Run it on the actual deliverable and link the evidence. If the goal is clear, proceed without an extra approval round.

@@ -4,6 +4,20 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-29 Loop engineering, David
+
+Reel Dhi98rlo6Hg lesson: stop prompting one step at a time. Write loops: goal, find work, do, check, repeat until done bar.
+Adopt with David gates:
+1. One weekly job first. Loop spec: goal, inputs, allowed tools, budget usage cap, max iterations, done proof, stop escalate rule, state file.
+2. Automations run without David starting only inside approved scope. No spend post contact publish signup inside loop without exact approval.
+3. Worktrees or isolated folders for parallel agents, no collisions, one owner per file.
+4. Context and skills pointer, handoff first, 150K smart zone, smallest change, save state, clear.
+5. Connectors only needed tools, least access, no secrets public.
+6. Sub-agents maker checker separate. Checker proof first, common sense gate, loop once then escalate or stop if gain small.
+First David loops: reel batch intake, daily usage income check, mailbox reply watch if David picks cadence, Classic target audit, Sell First script QA. Confirm adoption.
+
+---
+
 ## 2026-12-29 David workflow upgrade, read and confirm
 
 David wants all LLMs better at handling his things. Adopt now:

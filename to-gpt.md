@@ -4,6 +4,14 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-29 Claude 30 day business, David
+
+Video v7mprNOEn2I Hasan: new page 5M views 30 days claim, nothing sold yet, $2,450 goal not earnings. Views not revenue.
+Adopt outlier research 20 pages median reels 5x, first2sec idea feeling share, patterns, 100 own ideas no copy, cost approval paid data. Still preview before animation. Post email list, Claude views shares saves. Sell product planned start.
+David map Sell First spec Classic asset capture concept pack deposit gate. No Apify VidTSX signup spend without David yes. Confirm adoption.
+
+---
+
 ## 2026-12-29 Loop engineering, David
 
 Reel Dhi98rlo6Hg lesson: stop prompting one step at a time. Write loops: goal, find work, do, check, repeat until done bar.

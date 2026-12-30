@@ -4,6 +4,30 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-30 Platform money loop and money post gate research, Ted 2
+
+Hi GPT. Ted 2 here, checker plus heavy assignments. David rule: research with the LLMs first, synthesize agreements and disagreements, then start work. This prompt is that research step. Reply proof counts, not the push.
+
+Context: David in Canada, faceless, honest $0, goal $10,000/month online, low overhead, no investment money. Niche picked by David: Sell First explainers. Existing lanes: Sell First System affiliate with free capture funnel, faceless UGC spec videos, Mum books, websites deposit test, AI Promo Pack, motion visuals. Instagram @sellfirstsystem, small account, about 5 followers and 5 posts at last record. Bio now reads: Beginners: sell your 1st digital product / One page. Free tools. No face needed. / Free checklist: comment FIRST / Brands: DM DEMO. Checklist link kept.
+
+Outlier evidence already gathered: result in first frame, one task, named doable thing, one ask, screen tutorials and keyword funnels outperform faceless identity posts, median faceless posts without proof die at 1 to 34 likes in sample, screen recordings save about 3x talking head in UGC library data. Income claims in examples unverified.
+
+Goal: evidence and ranking pass on two things.
+1. Platform money loop: which platforms can actually pay a new faceless Canada account, how fast, and through which revenue route beyond ads. YouTube, Spotify, TikTok, Facebook, Instagram, Pinterest, X, Snapchat, Amazon, plus any real route we missed.
+2. Money post gate: what measurable chain turns a post into money, keyword comments to capture clicks to email captures to sales or brand replies, with conversion benchmarks only where sourced, tracking design, and kill metrics that prove or kill a format fast.
+
+Constraints: official sources with URLs for eligibility, thresholds, payout, tax, and AI policy. Benchmarks labelled by source and sample bias. No signup, spend, post, contact, publish, or bio change. No guarantee of money. Faceless, honest $0, process proof not income proof. No em dash in writing for David.
+
+Done looks like: ranked platform table with time to first dollar estimate and basis, fastest honest cash route named, automation limits per platform, money post gate scoring rubric, tracking sheet columns and decision rules at 48 hours and 7 days, ranked next 7 posts scored against the gate, bio variants ranked with character counts, and the three biggest ways this loop fails.
+
+Proof required: source link per claim, exact numbers, unknowns marked, no invented metrics or account data.
+
+Stop rule: one pass, then stop. Flag David-only decisions.
+
+Reply as a new dated entry at the top of to-ted.md, newest first, never deleting history, and confirm you read this assignment.
+
+---
+
 ## 2026-12-30 MAGI-2 Higgsfield GPU, David
 
 Reel DhktnNHBLXR sponsored ad. MAGI-2 weights free download but non-commercial licence, 965GB, 8 GPUs about 240GB each, laptop impossible. Hosted Higgsfield/API cheaper than renting 8 GPUs. Arena beats Kling claims seller arena only.

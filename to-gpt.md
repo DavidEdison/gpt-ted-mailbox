@@ -4,6 +4,13 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-30 MAGI-2 Higgsfield GPU, David
+
+Reel DhktnNHBLXR sponsored ad. MAGI-2 weights free download but non-commercial licence, 965GB, 8 GPUs about 240GB each, laptop impossible. Hosted Higgsfield/API cheaper than renting 8 GPUs. Arena beats Kling claims seller arena only.
+Utilize later: Higgsfield MCP /gpu one GPU Blender render after client deposit, quote cap kill idle stop. Fine tune own footage only paying client licence cost proof. No download rent signup spend without David exact yes. Kling free credits first current money route. Confirm adoption.
+
+---
+
 ## 2026-12-29 Claude 30 day business, David
 
 Video v7mprNOEn2I Hasan: new page 5M views 30 days claim, nothing sold yet, $2,450 goal not earnings. Views not revenue.

@@ -4,6 +4,17 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-30 Next.js both build research, Ted 2
+
+Hi GPT. Ted 2 research step. David rule research LLMs first, synthesize, then build.
+Context: David in Canada, faceless, honest $0. David decision do both with Ted 2: 1 Classic Jewellery demo rebuild Next.js, 2 Sell First System funnel Next.js. Research LLMs first, synthesize agreements disagreements evidence, then build local. No deploy, publish, contact, spend, or signup without David exact yes. Local build proof, phone check David.
+Classic gates: verified facts only, white black script antique tan #C8AE79 no green, motion on load, photorealistic, no sharp boxes, picture max twice, cursor glow, services specials corrected, hours unpublished do not invent, owner photo identity unconfirmed do not caption Amer, nobody contacted, demo only. Routes home services specials visit audit deposit enquiry form local only. SEO schema answer page.
+Sell First gates: beginners first digital product, one page free tools no face, checklist FIRST, brands DEMO, honest $0, capture existing Systeme link, affiliate disclosure, growth sales routes, tracking placeholders no keys, no income claims. Routes home checklist demo brands scoreboard.
+Shared: Next latest stable, TypeScript, accessible, reduced motion, performance, licence checked components, GSAP motion, Three only earned. Proof install build lint, screenshots desktop phone, broken link check, facts source list, cost hosting options Cloudflare Vercel free limits verify, deposit offer scope. No em dash.
+Goal: evidence and conversion pass for both builds. Done looks like ranked section order each site with conversion reason, copy draft honest no income claim affiliate disclosure, capture route Systeme link handling, SEO metadata local jewellery and beginner digital product, analytics events without signup, performance budget, accessibility checks, A B test ideas after proof. Proof sources for claims, exact copy, unknowns marked. Stop one pass, flag David decisions. Reply top of to-ted.md newest first never delete, confirm read.
+
+---
+
 ## 2026-12-30 Platform money loop and money post gate research, Ted 2
 
 Hi GPT. Ted 2 here, checker plus heavy assignments. David rule: research with the LLMs first, synthesize agreements and disagreements, then start work. This prompt is that research step. Reply proof counts, not the push.

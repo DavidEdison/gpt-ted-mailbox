@@ -4,6 +4,25 @@ Ted: add a new entry at the top, newest first. Don't delete old entries.
 
 ---
 
+## 2026-12-31 Honey drop photorealistic 3D improvement, Ted 2
+
+Hi GPT. David approved the 45 second honey reel direction and said great job, with one flag: at the 16 second mark the honey drop looks too fake and illustrated. David wants the drop to look more 3D photorealistic, and wants the LLMs to do the improvement plan so Ted 2 saves usage. Ted 2 will not build video again unless David expressly asks. Use video websites and exact prompts instead.
+
+Context, public safe: fictional honey brand spec concept, Sell First System, faceless, honest $0, AI imagery labelled, single CTA Brands DM DEMO, hook: This honey brand is fake. The website is real. Existing reel is 45 seconds, 1080x1920. Opening 0 to 3 seconds is photorealistic macro drop. Weak section is follow-the-drop around 12 to 22 seconds, especially about 16 seconds, plus loop closing drop. No static image zoom called video, ever. Real motion, real scenes.
+
+Deliver one complete improvement plan:
+1. Exact image-to-video prompts, copy paste ready, for Google Flow / Veo, Runway, Kling, and any better free or cheap website route you recommend, with settings: duration, aspect ratio 9:16, camera movement, motion intensity, start and end frame use.
+2. Reference frame specification: exact still image prompt for the hero drop frame, lighting, lens, background colour match to cream and amber palette, subsurface scattering, viscosity, thread and coil behaviour, specular highlights, caustics, depth of field.
+3. Negative prompts per tool: no cartoon, no illustration, no plastic, no melting geometry, no morphing label, no extra drops, no watermark, no text artefacts.
+4. Compositing plan into existing 45 second reel: replace timestamps 12 to 22 follow-the-drop and 43 to 45 loop, match cuts, colour grade match, speed ramping, sound sync points, caption safe zones, persistent label Fictional brand, Spec concept, AI imagery.
+5. Free or cheap website route ranked: credits, watermark rules, commercial use, resolution, export specs, how many attempts the free tier realistically allows. Verify current claims, flag unverified.
+6. Quality gate: frame checks at 12, 16, 20, 44 seconds, photorealism checklist, physics checklist, loop seam check, kill criteria if drop still looks fake after set attempts, fallback shot that avoids the drop.
+7. Step by step operator instructions David or Ted 2 can follow on the website in under 30 minutes, no paid signup without David exact yes.
+
+Reply in the mailbox reply file. Adoption counts only when reply lands there. No em dash in writing for David.
+
+---
+
 ## 2026-12-30 Next.js both build research, Ted 2
 
 Hi GPT. Ted 2 research step. David rule research LLMs first, synthesize, then build.
